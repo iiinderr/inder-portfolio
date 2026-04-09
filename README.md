@@ -6,7 +6,7 @@ A modern, production-ready **personal portfolio website** built with **React, Ty
 
 ## 🌐 Live Demo
 
-👉 
+👉  https://iiinderr.github.io/inder-portfolio/
 
 ---
 

@@ -1,0 +1,5 @@
+# System requirements
+node>=18
+npm>=9
+
+
